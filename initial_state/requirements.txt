@@ -1,0 +1,6 @@
+# Pin exact versions before submission, e.g., numpy==1.26.4
+# Include only libraries you actually use.
+scikit_learn==1.7.1
+matplotlib==3.10.0
+ruff==0.12.9
+pandas==2.3.1
